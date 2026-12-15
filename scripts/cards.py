@@ -106,10 +106,13 @@ streak = f"""<svg xmlns='http://www.w3.org/2000/svg' width='820' height='{H}' vi
 <text x='781' y='264' font-size='11' fill='{MUTED}' text-anchor='end'>Actualizado {fd(today)}</text>
 </svg>"""
 
-# Lenguajes (repos públicos propios, por tamaño de código)
+# Lenguajes (repos públicos propios, por tamaño de código). HTML se excluye: son salidas
+# generadas (RMarkdown, presentaciones), no código escrito a mano.
+SKIP = {'HTML'}
 langs = {}
 for r in repos:
     for n, (sz, c) in r['langs'].items():
+        if n in SKIP: continue
         langs[n] = (langs.get(n, (0, c))[0] + sz, c)
 top = sorted(langs.items(), key=lambda kv: -kv[1][0])[:6]
 tot = sum(v[0] for _, v in top) or 1
