@@ -116,7 +116,7 @@ Ingeniero ambiental · Estudiante de Maestría en Ingeniería – Recursos Hidr�
 ## Degree
 ```txt
 College            8 years  █████████████████████████   100.00 %
-Master's program   2026–29  ██████▓▒░░░░░░░░░░░░░░░░░   in progress
+Master's program   2026–29  ███████████▓▒░░░░░░░░░░░░   50.00 %
 Doctoral program   someday  ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.00 %
 ```
 
