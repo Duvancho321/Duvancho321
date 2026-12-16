@@ -14,7 +14,7 @@ Ingeniero ambiental · Estudiante de Maestría en Ingeniería – Recursos Hidr�
 - 🎓 **MSc in Engineering – Hydraulic Resources**, Universidad Nacional de Colombia, Medellín (2026–2029)
 - 🔭 **Previously** at [SIATA](https://siata.gov.co) (Sistema de Alerta Temprana de Medellín, 2021–2026): data quality, air-quality forecasting and low-cost sensor networks
 - 🌀 **Research**: tropical cyclones, machine learning for air quality and hydrometeorology
-- 🤝 Member of the *AI in Atmospheric and Oceanic Sciences* study group and part of the team behind **GECAL** (Latin American Air Quality Study Group)
+- 🤝 Member of the *AI in Atmospheric and Oceanic Sciences* study group and part of the team behind **[GECAL](https://gecal26.github.io/es/)** (Latin American Air Quality Study Group)
 - 🌐 More about me, publications and talks: **[duvancho321.github.io](https://duvancho321.github.io)**
 
 ---
